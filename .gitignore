@@ -1,0 +1,60 @@
+# Vivado build artifacts
+.Xil/
+.ipcache/
+.run/
+_x/
+xsim.dir/
+*.wdb
+*.vcd
+*.saif
+*.log
+*.jou
+*.pb
+*.str
+
+# Vivado project files (generated)
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+ 
+# Build outputs
+*.xo
+*.xclbin
+*.link_summary
+*.compile_summary
+packaged_kernel_*/
+tmp_kernel_pack_*/
+user-xo/
+user-xclbin/
+xrt.run_summary
+*.backup.jou
+hw/eda_u200/eda-nli-kernel/host
+hw/eda_u200/eda-nli-kernel/emconfig.json
+
+# Simulation artifacts
+*.csv
+webtalk/
+.Xil/
+*.wdb
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Editor
+.vscode/
+*.swp
+*~
+
+# Generated results
+sw/eda_results/
+
+# Simulation-generated .mem (in engine working dir)
+hw/eda_u200/eda-nli-kernel/src/nli_engine/*.mem
+
+# IDE / tool settings
+.claude/
